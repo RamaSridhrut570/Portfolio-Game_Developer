@@ -1,4 +1,4 @@
-# Rama Sridhrut, Game Developer
+# Pisupati Rama Sridhrut, Game Developer
 
 My portfolio: https://ramasridhrut570.github.io/One-Page_Portfolio/
 
